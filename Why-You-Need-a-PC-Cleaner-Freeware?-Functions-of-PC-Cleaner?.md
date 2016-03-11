@@ -18,3 +18,5 @@ Your PC is loaded with unwanted cookies, temporary files, browsing history, and 
 
 Security
 This PC cleaner software provides ultimate protection to your PC that can truly scan it and help it work without any errors and improves its performance. It completely delivers the protection and it is available easily from its official site. It can easily manage various critical security problems. It ensures security with its Backup and Restore options. 
+
+http://www.swiftpcoptimizer.com/pc-cleaner.php
